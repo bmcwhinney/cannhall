@@ -1,315 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#c51718">
-    
-    <title>Cann Hall Methodist Church | Leytonstone, London</title>
-    <meta name="description" content="Welcome to Cann Hall Methodist Church in Leytonstone, East London. Join our welcoming community. Our full website is currently under construction and coming soon.">
-    <meta name="keywords" content="Cann Hall Methodist Church, church Leytonstone, Methodist church London, E11 church, Cann Hall Road, Christian community East London">
-    <link rel="canonical" href="https://cannhall.netlify.app">
-
-    <meta property="og:title" content="Cann Hall Methodist Church | Leytonstone">
-    <meta property="og:description" content="A welcoming Methodist church community in Leytonstone, East London. Full website coming soon.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="image_desktop.jpg">
-
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛪</text></svg>">
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Church",
-      "name": "Cann Hall Methodist Church",
-      "url": "https://cannhall.netlify.app",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "296 Cann Hall Road",
-        "addressLocality": "Leytonstone",
-        "addressRegion": "London",
-        "postalCode": "E11 3NN",
-        "addressCountry": "UK"
-      },
-      "description": "A welcoming Methodist church and community hub located in Leytonstone, London.",
-      "denomination": "Methodist",
-      "logo": "image_desktop.jpg",
-      "openingHours": "Su 09:00-10:00"
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ad2132">
+  <title>Cann Hall Methodist Church | Leytonstone, London</title>
+  <meta name="description" content="Welcome to Cann Hall Methodist Church in Leytonstone, East London. Join us for Sunday worship at 9:00 am at 296 Cann Hall Road.">
+  <link rel="canonical" href="https://cannhall.netlify.app/">
+  <meta property="og:title" content="Cann Hall Methodist Church | Leytonstone">
+  <meta property="og:description" content="A welcoming Methodist church in Leytonstone, East London. Join us on Sundays at 9:00 am.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="image_desktop.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛪</text></svg>">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Church",
+    "name": "Cann Hall Methodist Church",
+    "url": "https://cannhall.netlify.app/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "296 Cann Hall Road",
+      "addressLocality": "Leytonstone",
+      "addressRegion": "London",
+      "postalCode": "E11 3NN",
+      "addressCountry": "UK"
+    },
+    "description": "A Methodist church located in Leytonstone, London.",
+    "denomination": "Methodist",
+    "openingHours": "Su 09:00-10:00"
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --red: #ad2132;
+      --red-dark: #871b29;
+      --ink: #202b29;
+      --muted: #56615e;
+      --cream: #f9f7f2;
+      --white: #fff;
+      --line: #e6e4dc;
     }
-    </script>
-
-    <style>
-        /* HTML5 Semantic Elements */
-        article, aside, details, figcaption, figure, footer, header, main, nav, section { display: block; }
-
-        /* Official Methodist Brand Variables */
-        :root {
-            --methodist-red: #c51718; /* Official Pantone 186 Hex */
-            --dark-text: #222222;
-            --body-text: #444444;
-            --bg-color: #ffffff;
-            --light-grey: #f4f4f4;
-            --border-grey: #e0e0e0;
-        }
-
-        html {
-            box-sizing: border-box;
-            -webkit-text-size-adjust: 100%;
-            height: 100%;
-        }
-
-        *, *:before, *:after { box-sizing: inherit; }
-
-        body {
-            margin: 0;
-            padding: 0;
-            /* Official Methodist font is Franklin Gothic, with clean fallbacks */
-            font-family: "Franklin Gothic Medium", "Franklin Gothic Book", "ITC Franklin Gothic", Arial, sans-serif;
-            text-rendering: optimizeLegibility;
-            color: var(--body-text);
-            background-color: var(--bg-color);
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        /* Top Brand Accent Line */
-        .brand-bar {
-            height: 8px;
-            width: 100%;
-            background-color: var(--methodist-red);
-        }
-
-        /* Main App Wrapper */
-        .page-wrapper {
-            display: flex;
-            flex-direction: column;
-            flex: 1;
-            max-width: 1200px;
-            margin: 0 auto;
-            width: 100%;
-            padding: 3rem 2rem;
-        }
-
-        /* Split Screen Layout for Desktop */
-        .content-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-            flex: 1;
-        }
-
-        /* Image Styling - Clean and Crisp */
-        .image-col {
-            width: 100%;
-        }
-
-        .featured-image {
-            width: 100%;
-            height: auto;
-            border-radius: 4px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-            display: block;
-            border: 1px solid var(--border-grey);
-        }
-
-        /* Typography */
-        h1, h2, h3 {
-            color: var(--dark-text);
-            font-weight: 600;
-            line-height: 1.1;
-            margin: 0;
-        }
-
-        h1 {
-            font-size: 3rem;
-            letter-spacing: -0.5px;
-            margin-bottom: 0.5rem;
-        }
-
-        .subtitle {
-            font-size: 1.25rem;
-            color: var(--body-text);
-            margin: 0 0 2.5rem 0;
-            font-weight: normal;
-        }
-
-        /* Status Box - Modern Alert Style */
-        .status-box {
-            background-color: var(--light-grey);
-            border-left: 6px solid var(--methodist-red);
-            padding: 2rem;
-            margin-bottom: 2.5rem;
-            border-radius: 0 4px 4px 0;
-        }
-
-        .status-box h2 {
-            font-size: 1.5rem;
-            margin: 0 0 1rem 0;
-            color: var(--methodist-red);
-        }
-
-        .status-box p { 
-            line-height: 1.6; 
-            margin: 0; 
-            font-size: 1.1rem;
-        }
-
-        /* Address Section */
-        .info-section {
-            padding-top: 1rem;
-        }
-
-        .info-section h3 {
-            font-size: 1.2rem;
-            margin-bottom: 1rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--dark-text);
-        }
-
-        address {
-            font-style: normal;
-            font-size: 1.1rem;
-            line-height: 1.8;
-            margin: 0;
-        }
-
-        .service-time {
-            font-size: 1.25rem;
-            font-weight: 600;
-            color: var(--methodist-red);
-            margin: 0;
-        }
-
-        .contact-name {
-            font-weight: 600;
-            color: var(--dark-text);
-            margin: 0.5rem 0 0.25rem 0;
-        }
-
-        .contact-link {
-            color: var(--methodist-red);
-            text-decoration: none;
-            font-size: 1.1rem;
-        }
-
-        .contact-link:hover {
-            text-decoration: underline;
-        }
-
-        .info-section p {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            margin: 0;
-        }
-
-        /* Minimalist Footer */
-        footer {
-            text-align: left;
-            font-size: 0.9rem;
-            color: #777;
-            padding-top: 3rem;
-            margin-top: auto;
-            border-top: 1px solid var(--border-grey);
-        }
-
-        /* Responsive Design */
-        @media screen and (max-width: 900px) {
-            .content-grid {
-                grid-template-columns: 1fr;
-                gap: 2.5rem;
-            }
-            .page-wrapper {
-                padding: 2rem 1.5rem;
-            }
-            h1 { font-size: 2.4rem; }
-            .image-col { order: -1; /* Forces image to top on mobile */ }
-        }
-
-        @media screen and (max-width: 480px) {
-            h1 { font-size: 2rem; }
-            .status-box { padding: 1.5rem; }
-        }
-    </style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; border-radius: 3px; }
+    .shell { width: min(100% - 48px, 1160px); margin-inline: auto; }
+    .site-header { border-top: 6px solid var(--red); }
+    .header-inner {
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 800; font-size: 1.05rem; letter-spacing: -.025em; }
+    .brand-mark { width: 34px; height: 34px; border-radius: 50%; background: var(--red); color: white; display: grid; place-items: center; font-family: Georgia, serif; font-size: 1.35rem; line-height: 1; }
+    .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(16px, 3vw, 36px); }
+    .site-nav a { color: var(--muted); text-decoration: none; font-size: .94rem; font-weight: 700; }
+    .site-nav a:hover { color: var(--red); }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.03fr);
+      align-items: center;
+      gap: clamp(36px, 5vw, 76px);
+      padding-block: clamp(56px, 8vw, 112px);
+    }
+    .eyebrow { margin: 0 0 20px; color: var(--red); font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 620px; margin-bottom: 24px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(3.4rem, 6.5vw, 6.3rem); font-weight: 400; line-height: .98; letter-spacing: -.055em; }
+    .hero-lead { max-width: 490px; margin-bottom: 30px; color: var(--muted); font-size: clamp(1.1rem, 1.8vw, 1.28rem); line-height: 1.65; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 13px 20px; border: 1px solid var(--red); border-radius: 999px; background: var(--red); color: white; font-size: .95rem; font-weight: 700; text-decoration: none; transition: background .2s, color .2s, transform .2s; }
+    .button:hover { background: var(--red-dark); transform: translateY(-2px); }
+    .button.secondary { background: transparent; color: var(--red); }
+    .button.secondary:hover { background: #f2e6e5; }
+    .hero-figure { margin: 0; position: relative; }
+    .hero-figure::before { content: ''; position: absolute; z-index: -1; inset: 20px -18px -18px 20px; border-radius: 25px; background: #e9ddd4; }
+    .hero-figure img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 605; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(32,43,41,.12); }
+    .hero-figure figcaption { margin-top: 18px; color: var(--muted); font-size: .87rem; }
+    .details { border-top: 1px solid var(--line); padding-block: clamp(60px, 7vw, 96px); }
+    .section-head { max-width: 640px; margin-bottom: 34px; }
+    .section-head h2 { margin-bottom: 12px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.3rem, 4vw, 3.6rem); font-weight: 400; letter-spacing: -.045em; line-height: 1.1; }
+    .section-head p { margin-bottom: 0; color: var(--muted); line-height: 1.6; }
+    .detail-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .detail-card { min-width: 0; padding: clamp(24px, 3vw, 34px); border: 1px solid var(--line); border-radius: 18px; background: var(--white); }
+    .detail-card .number { display: block; margin-bottom: 26px; color: var(--red); font-size: .78rem; font-weight: 800; letter-spacing: .12em; }
+    .detail-card h3 { margin-bottom: 13px; font-size: 1.22rem; letter-spacing: -.025em; }
+    .detail-card p, .detail-card address { margin-bottom: 0; color: var(--muted); font-size: 1rem; font-style: normal; line-height: 1.7; }
+    .detail-card strong { color: var(--ink); }
+    .detail-card a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    .notice { display: flex; align-items: start; gap: 16px; margin-top: 20px; padding: 20px 24px; border-radius: 15px; background: #f0ece4; }
+    .notice span { color: var(--red); font-size: 1.4rem; line-height: 1; }
+    .notice p { margin: 0; color: var(--muted); line-height: 1.6; }
+    .notice strong { color: var(--ink); }
+    .site-footer { border-top: 1px solid var(--line); padding-block: 27px 34px; color: var(--muted); font-size: .88rem; }
+    .site-footer .shell { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .site-footer p { margin: 0; }
+    @media (max-width: 840px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-figure { max-width: 640px; }
+      .detail-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 620px) {
+      .shell { width: min(100% - 36px, 1160px); }
+      .header-inner { min-height: 76px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 17px; padding-block: 19px; }
+      .site-nav { gap: 20px; }
+      .hero { padding-block: 48px 70px; }
+      .hero-figure::before { inset: 12px -8px -8px 12px; }
+      .detail-grid { grid-template-columns: 1fr; }
+      .detail-card .number { margin-bottom: 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .button { transition: none; }
+      .button:hover { transform: none; }
+    }
+  </style>
 </head>
 <body>
-
-    <div class="brand-bar"></div>
-
-    <div class="page-wrapper">
-        
-        <main class="content-grid">
-            
-            <div class="text-col">
-                <header>
-                    <h1>Cann Hall Methodist Church</h1>
-                    <p class="subtitle">Leytonstone, London</p>
-                </header>
-
-                <div class="status-box">
-                    <h2>Full Site Coming Soon</h2>
-                    <p>We are currently building a new digital home for our church family and local community. Please check back shortly for updates, service times, and events.</p>
-                </div>
-
-                <div class="info-section">
-                    <h3>Sunday Service</h3>
-                    <p class="service-time">9:00 am</p>
-                </div>
-
-                <div class="info-section">
-                    <h3>Visit Us</h3>
-                    <address>
-                        296 Cann Hall Road<br>
-                        Leytonstone, London<br>
-                        E11 3NN<br>
-                        United Kingdom
-                    </address>
-                </div>
-
-                <div class="info-section">
-                    <h3>Enquiries</h3>
-                    <p>For any enquiries, please contact:</p>
-                    <p class="contact-name">Mike Long</p>
-                    <p>
-                        <a href="tel:+447458002274" class="contact-link">07458 002 274</a>
-                    </p>
-                    <p>
-                        <a href="mailto:mike.long@methodist.org.uk" class="contact-link">mike.long@methodist.org.uk</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="image-col">
-                <picture>
-                    <source
-                        type="image/webp"
-                        srcset="image_mobile.webp 480w, image_desktop.webp 800w"
-                        sizes="(max-width: 900px) 100vw, 50vw">
-                    <source
-                        type="image/jpeg"
-                        srcset="image_mobile.jpg 480w, image_desktop.jpg 800w"
-                        sizes="(max-width: 900px) 100vw, 50vw">
-                    <img
-                        src="image_desktop.jpg"
-                        alt="Illustration of Cann Hall Methodist Church"
-                        class="featured-image"
-                        width="800"
-                        height="605"
-                        loading="eager"
-                        decoding="async">
-                </picture>
-            </div>
-
-        </main>
-
-        <footer>
-            <p>&copy; 2026 Cann Hall Methodist Church. All rights reserved.</p>
-        </footer>
-
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Cann Hall Methodist Church, back to top"><span class="brand-mark" aria-hidden="true">✝</span><span>Cann Hall Methodist Church</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#visit">Visit us</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-
+  </header>
+  <main id="top">
+    <section class="shell hero" aria-labelledby="welcome-title">
+      <div>
+        <p class="eyebrow">Leytonstone, East London</p>
+        <h1 id="welcome-title">Welcome to Cann Hall.</h1>
+        <p class="hero-lead">Join us for Sunday worship at Cann Hall Methodist Church. Whether you are visiting for the first time or returning, you are welcome here.</p>
+        <div class="hero-actions">
+          <a class="button" href="#services">Plan your visit <span aria-hidden="true">&nbsp;↗</span></a>
+          <a class="button secondary" href="mailto:mike.long@methodist.org.uk">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <picture>
+          <source type="image/webp" srcset="image_mobile.webp 480w, image_desktop.webp 800w" sizes="(max-width: 840px) 100vw, 50vw">
+          <source type="image/jpeg" srcset="image_mobile.jpg 480w, image_desktop.jpg 800w" sizes="(max-width: 840px) 100vw, 50vw">
+          <img src="image_desktop.jpg" alt="Illustration of Cann Hall Methodist Church" width="800" height="605" decoding="async" fetchpriority="high">
+        </picture>
+        <figcaption>Cann Hall Methodist Church, Leytonstone</figcaption>
+      </figure>
+    </section>
+    <section class="details" id="services" aria-labelledby="details-title">
+      <div class="shell">
+        <div class="section-head">
+          <p class="eyebrow">Good to know</p>
+          <h2 id="details-title">Come as you are.</h2>
+          <p>Here is everything you need for a first visit.</p>
+        </div>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <span class="number" aria-hidden="true">01 / WORSHIP</span>
+            <h3>Sunday service</h3>
+            <p><strong>9:00 am every Sunday</strong><br>We would love to welcome you.</p>
+          </article>
+          <article class="detail-card" id="visit">
+            <span class="number" aria-hidden="true">02 / FIND US</span>
+            <h3>Visit us</h3>
+            <address>296 Cann Hall Road<br>Leytonstone, London<br>E11 3NN, United Kingdom</address>
+          </article>
+          <article class="detail-card" id="contact">
+            <span class="number" aria-hidden="true">03 / SAY HELLO</span>
+            <h3>Enquiries</h3>
+            <p>Contact Mike Long<br><a href="tel:+447458002274">07458 002 274</a><br><a href="mailto:mike.long@methodist.org.uk">mike.long@methodist.org.uk</a></p>
+          </article>
+        </div>
+        <div class="notice" role="note">
+          <span aria-hidden="true">✳</span>
+          <p><strong>Our new website is on its way.</strong> Check back for more news and events. For now, please contact us with any questions.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell"><p>&copy; 2026 Cann Hall Methodist Church</p><p>Leytonstone, London</p></div>
+  </footer>
 </body>
 </html>
