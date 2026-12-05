@@ -85,6 +85,20 @@
     .button.secondary:hover { background: #f2e6e5; }
     .hero-figure { margin: 0; }
     .hero-figure img { display: block; width: 100%; height: auto; aspect-ratio: 800 / 605; object-fit: cover; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(32,43,41,.07); }
+    .christmas { padding-block: clamp(64px, 8vw, 104px); background: #f0f2ec; border-block: 1px solid var(--line); }
+    .christmas-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 430px); align-items: center; gap: clamp(38px, 6vw, 90px); }
+    .christmas-copy h2 { max-width: 620px; margin-bottom: 22px; color: #183c3c; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.8rem, 5vw, 4.6rem); font-weight: 400; letter-spacing: -.05em; line-height: 1.04; }
+    .christmas-intro { max-width: 550px; margin-bottom: 36px; color: var(--muted); font-size: 1.1rem; line-height: 1.7; }
+    .christmas-services { border-top: 1px solid #cdd6cc; }
+    .christmas-service { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 21px; border-bottom: 1px solid #cdd6cc; }
+    .christmas-date { margin: 0 0 5px; color: #5f716c; font-size: .84rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+    .christmas-service h3 { margin: 0; color: #183c3c; font-size: 1.35rem; letter-spacing: -.025em; }
+    .christmas-time { flex: none; margin: 0; color: #795736; font-family: Georgia, 'Times New Roman', serif; font-size: 1.65rem; white-space: nowrap; }
+    .christmas-location { margin: 25px 0 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+    .christmas-poster { margin: 0; }
+    .christmas-poster img { display: block; width: 100%; height: auto; border: 1px solid #d9d8ca; border-radius: 12px; box-shadow: 0 10px 30px rgba(24,60,60,.08); }
+    .poster-link { display: inline-block; margin-top: 14px; color: #183c3c; font-size: .94rem; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .poster-link:hover { color: var(--red); }
     .details { border-top: 1px solid var(--line); padding-block: clamp(60px, 7vw, 96px); }
     .section-head { max-width: 640px; margin-bottom: 34px; }
     .section-head h2 { margin-bottom: 12px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.3rem, 4vw, 3.6rem); font-weight: 400; letter-spacing: -.045em; line-height: 1.1; }
@@ -106,6 +120,8 @@
     @media (max-width: 840px) {
       .hero { grid-template-columns: 1fr; }
       .hero-figure { max-width: 640px; }
+      .christmas-grid { grid-template-columns: 1fr; }
+      .christmas-poster { width: min(100%, 440px); }
       .detail-grid { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 620px) {
@@ -113,6 +129,8 @@
       .header-inner { min-height: 76px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 17px; padding-block: 19px; }
       .site-nav { gap: 20px; }
       .hero { padding-block: 48px 70px; }
+      .christmas-service h3 { font-size: 1.16rem; }
+      .christmas-time { font-size: 1.35rem; }
       .detail-grid { grid-template-columns: 1fr; }
       .detail-card .number { margin-bottom: 15px; }
     }
@@ -128,6 +146,7 @@
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="Cann Hall Methodist Church, back to top"><span class="brand-mark" aria-hidden="true">✝</span><span>Cann Hall Methodist Church</span></a>
       <nav class="site-nav" aria-label="Main navigation">
+        <a href="#christmas">Christmas</a>
         <a href="#services">Services</a>
         <a href="#visit">Visit us</a>
         <a href="#contact">Contact</a>
@@ -152,6 +171,32 @@
           <img src="image_desktop.jpg" alt="Illustration of Cann Hall Methodist Church" width="800" height="605" decoding="async" fetchpriority="high">
         </picture>
       </figure>
+    </section>
+    <section class="christmas" id="christmas" aria-labelledby="christmas-title">
+      <div class="shell christmas-grid">
+        <div class="christmas-copy">
+          <p class="eyebrow">December 2026 at Cann Hall</p>
+          <h2 id="christmas-title">Celebrate Christmas with us.</h2>
+          <p class="christmas-intro">You are warmly invited to join us for our Christmas services at Cann Hall Methodist Church.</p>
+          <div class="christmas-services">
+            <article class="christmas-service">
+              <div><p class="christmas-date">Christmas Eve · 24 December</p><h3>Carol Service</h3></div>
+              <p class="christmas-time">5:00 pm</p>
+            </article>
+            <article class="christmas-service">
+              <div><p class="christmas-date">Christmas Day · 25 December</p><h3>Celebration Service</h3></div>
+              <p class="christmas-time">9:00 am</p>
+            </article>
+          </div>
+          <p class="christmas-location">296 Cann Hall Road, Leytonstone · by the railway bridge</p>
+        </div>
+        <figure class="christmas-poster">
+          <a href="christmas-services-2026.png" aria-label="Open the full Cann Hall Christmas services poster">
+            <img src="christmas-services-2026.png" alt="Cann Hall Christmas services poster with colourful stained-glass illustrations" width="1280" height="1600" loading="lazy" decoding="async">
+          </a>
+          <figcaption><a class="poster-link" href="christmas-services-2026.png">View full poster <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </div>
     </section>
     <section class="details" id="services" aria-labelledby="details-title">
       <div class="shell">
